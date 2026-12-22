@@ -1,46 +1,28 @@
 ---
-title: "Luxo Jr. - The Robotic Lamp (6-DoF Interactive Platform)"
-excerpt: "A 6-DoF robotic lamp that senses and responds to human presence. Built on ROS 2 and powered by 3D perception, this project explores how expressive motion can emerge from minimal robotic embodiment.<br/><img src='/images/Luxo_Jr.jpg' width='350'  >"
+title: "Luxo Jr. — An Interactive Robotic Lamp"
+excerpt: "I helped build a robotic lamp that tracks your hand in 3D and responds with movement and light.<br/><img src='/images/Luxo_Jr.jpg' width='350'  >"
 collection: projects
 ---
 
-Inspired by Kevin Gene V. Gim's [robotic work](https://www.researchgate.net/profile/Kevin-Gim?_tp=eyJjb250ZXh0Ijp7ImZpcnN0UGFnZSI6InB1YmxpY2F0aW9uIiwicGFnZSI6InB1YmxpY2F0aW9uIn19), we built a **6-degree-of-freedom robotic lamp** that explores expressive, perception-driven interaction through minimalist embodiment.
+How much personality can a desk lamp show through movement alone? Inspired by Kevin Gene V. Gim's [robotics work](https://www.researchgate.net/profile/Kevin-Gim), I worked with a team to build a lamp that reacts when you move your hand.
 
-Instead of using a full bipedal configuration, this design adopts a **single leg mechanism**, mounted upside-down to achieve a naturally stable base while preserving rich motion capability.
+We turned a single robotic leg upside down and mounted it on a stable base. That gave the lamp **six degrees of freedom** to bend, turn, and tilt.
 
 <!-- ![](/images/Luxo_Jr.jpg) -->
 <img src="/images/Luxo_Jr.jpg" width="500">
 
-### **System Overview**
+## How the lamp follows your hand
 
-The entire system runs on **ROS 2**, deployed on a Raspberry Pi.
-
-It integrates:
-- A 3D depth camera for spatial perception
-- A smart light bulb for expressive feedback
-This allows the lamp to **sense its surroundings and respond in real time**, transforming it from a passive object into an interactive agent.
+A depth camera detects your hand and tracks its position in 3D. We ran **ROS 2** on a Raspberry Pi to process those measurements and control the lamp in real time. A smart bulb gives the lamp another way to respond through light.
 
 <!-- ![](/images/open_chain.png) -->
 <img src="/images/open_chain.png" width="350">
 
-### **Current Capabilities**
-
-At its current stage, the system supports:
-
-- **Hand detection**
-- **3D tracking**
-
-This enables the lamp to react to nearby human presence and movement.
-
-Future development will focus on:
-- richer sensing modalities
-- more expressive and vivid motion responses
-
-— pushing the system beyond functional robotics toward character-like interaction.
+I’d like to explore how additional sensors and a wider range of gestures could make the lamp’s reactions more expressive.
 
 <!-- ![](/images/hand_detection_xyz.jpg) -->
 <img src="/images/hand_detection_xyz.jpg" width="500">
 
-Don't forget to check out this [video demo](LINk)!
+[Watch the lamp in action](https://youtu.be/YQmZfHJ2zCw)
 
 <iframe width="450" height="450" src="https://www.youtube.com/embed/YQmZfHJ2zCw" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>

@@ -1,11 +1,11 @@
 ---
 title: "Tron Dance"
-excerpt: "A project for a performance in EE Night 2019<br/><img src='https://i.imgur.com/i9Zw5xK.jpg'>"
+excerpt: "I led a team of about 15 people to synchronize light-up costumes with music for EE Night 2019.<br/><img src='https://i.imgur.com/i9Zw5xK.jpg'>"
 collection: projects
 ---
 
-This performance came on stage at EE Night show 2019, which is inspired by a [show](https://www.youtube.com/watch?v=HvrCyIZb5q8) on "Got Talent Global". The costume consists of Electroluminescence light and LEDs, and is driven by customized circuits; some special props are also included. Our system include real-time WI-FI connection to coordinate the dancers, aligning with the music. 
+For EE Night 2019, I led a team of about 15 people to put on a dance performance inspired by [a routine on Got Talent Global](https://www.youtube.com/watch?v=HvrCyIZb5q8). Our challenge was to make the lights on every dancer’s costume change in time with the music.
 
-I was the leader of the tron dance team consists of around 15 members building the whole system from scratch. The whole system took us around three months to complete. It is definately one of the most amazing project I have participated in.
+We spent three months building the costumes, props, and control system from scratch. We designed custom circuits to drive the LEDs and electroluminescent lights, then used Wi-Fi to synchronize the lighting cues across the stage in real time.
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/fVEgpITWEyM" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>

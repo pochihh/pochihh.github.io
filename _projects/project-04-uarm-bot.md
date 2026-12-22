@@ -1,10 +1,11 @@
 ---
 title: "The UarmBot"
-excerpt: "An 8‑axis quadruped robot integrated with a 5‑axis robotic arm, aiming at performing general tasks<br/><img src='https://i.imgur.com/PiY8u9X.png'>"
+excerpt: "I paired a four-legged robot with a robotic arm so it could walk, detect objects, and manipulate them.<br/><img src='https://i.imgur.com/PiY8u9X.png'>"
 collection: projects
 ---
-This 8-axis quadruped robot, integrated with a 5-axis robotic arm, combines mobility and manipulation capabilities for versatile applications. Chen played a pivotal role in its development, designing the mechanism, assembling the hardware, and implementing an object detection and motion-based manipulation application. (See the video demo below.)
+I wanted to give a walking robot a way to interact with the objects around it. I designed a mechanism that combines an **eight-axis quadruped** with a **five-axis robotic arm** and assembled the hardware.
 
+I also wrote the software that detects objects and directs the arm’s movements to manipulate them.
 
 ![](https://i.imgur.com/PiY8u9X.png)
 ![](https://i.imgur.com/65OXnc9.png)
